@@ -14,3 +14,8 @@ __pycache__/
 
 # Raw download data
 data/raw/
+
+
+.ipynb_checkpoints/
+
+
